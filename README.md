@@ -8,7 +8,7 @@ Il progetto dimostra una gestione ibrida dei dati:
 
 ## Obiettivi del progetto
 
-- Aggregazione catalogo prodotti da piu sorgenti dati.
+- Aggregazione catalogo prodotti da più sorgenti dati.
 - Gestione operazioni CRUD su prodotti per sede.
 - Flussi di acquisto con fallback tra magazzini principali e remoti.
 - Distinzione ruoli utente standard/admin in fase di login.
@@ -30,7 +30,7 @@ Il progetto dimostra una gestione ibrida dei dati:
 
 ## Prerequisiti
 
-- Node.js 18+ (consigliato per disponibilita nativa di `fetch` lato server)
+- Node.js 18+ (consigliato per disponibilità nativa di `fetch` lato server)
 - npm
 - MongoDB Server + `mongosh`
 - MySQL Server
@@ -40,7 +40,7 @@ Il progetto dimostra una gestione ibrida dei dati:
 
 ### 1.1 Creazione database e tabelle
 
-Il file SQL di riferimento e:
+Il file SQL di riferimento è:
 
 - `progettoEcommerce/db/dbecommerce.sql`
 
@@ -157,4 +157,4 @@ Accesso applicazione:
 
 ## Note finali
 
-Questo progetto e stato realizzato con finalita didattico-progettuali per mostrare integrazione multi-servizio e multi-database in uno scenario e-commerce distribuito.
+Questo progetto è stato realizzato con finalità didattico-progettuali per mostrare integrazione multi-servizio e multi-database in uno scenario e-commerce distribuito.
